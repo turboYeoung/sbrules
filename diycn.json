@@ -9,6 +9,7 @@
         "63.251.124.0/24"
       ],
       "domain": [
+        "edge.microsoft.com",
         "see.krfly.com.cn",
         "time.apple.com"
       ],
