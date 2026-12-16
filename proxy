@@ -4,7 +4,9 @@
     {
       "domain_suffix": [
         "wikipedia.org",
-        "racknerd.com"
+        "racknerd.com",
+         "connectivitycheck.gstatic.com",
+         "connectivitycheck.android.com"
       ]
     }
   ]
